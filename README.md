@@ -35,7 +35,8 @@ java Main
 
 ## D. Screenshots
 
-![Program Output](C:\Users\firef\OneDrive\Изображения\Screenshots\output.png.png)
+<img width="1307" height="773" alt="image" src="https://github.com/user-attachments/assets/f6864472-e4ef-49db-948b-3a1ec47f90bf" />
+
 
 ## E. Reflection Section
 During this assignment, I practiced core Java OOP principles. Implementing encapsulation helped me understand how restricting direct field access ensures data integrity (for example, validating that GPA stays within valid bounds between 0.0 and 4.0).
